@@ -1,11 +1,12 @@
 {
   "revoked": [
-    "T01"
+    "T01",
+    "T03"
   ],
   "latest_version": "",
   "required": false,
   "download_url": "",
   "sha256": "",
-  "stamped": "2026-12-01T01:57:43+00:00",
-  "stamp": "5dYcsRdE4TTV+KKzmUuVuk/2mMPDWZ2enOT3FXbsBE95tWJgpiJHx1Hkp8ELyeIriAjPujrDYviwQBQJSOzhBQ=="
+  "stamped": "2026-12-01T02:06:25+00:00",
+  "stamp": "8vduDnC+TGqXCqcDbf9xxBttTkAHO3iyc5HoodjEw+zaKLq8gMWCshMV3/17L+18GTUDspzEiaIuHPGLJKmDCw=="
 }
