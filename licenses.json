@@ -3,10 +3,10 @@
     "T01",
     "T03"
   ],
-  "latest_version": "",
-  "required": false,
-  "download_url": "",
-  "sha256": "",
-  "stamped": "2026-12-01T02:06:25+00:00",
-  "stamp": "8vduDnC+TGqXCqcDbf9xxBttTkAHO3iyc5HoodjEw+zaKLq8gMWCshMV3/17L+18GTUDspzEiaIuHPGLJKmDCw=="
+  "latest_version": "1.12.0",
+  "required": true,
+  "download_url": "https://raw.githubusercontent.com/Stryfe132/Dealertrack-Companion-Updates-license-keys-/main/releases/Dealertrack-Companion-1.12.0.exe",
+  "sha256": "e459aa14ef84446a95ba51a14ebaab1fe930675753e1bf5cb8ca3bb9d6950644",
+  "stamped": "2026-12-10T03:06:55+00:00",
+  "stamp": "pOBlY5YiDtXKL2YroSXOz1mGMUeRC+n2rzs71YyUtZ8/Eerlm2u/Cju7i88S69J75vvFQR1yf+bo3sKB9e48Aw=="
 }
